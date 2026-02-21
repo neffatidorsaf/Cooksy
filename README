@@ -1,0 +1,22 @@
+# AI Cooking Assistant
+
+An AI-powered cooking assistant that suggests recipes based on available ingredients. The application uses a transformer model to generate recipe suggestions in Arabic.
+
+## Features
+
+- Web interface to input ingredients
+- AI-powered recipe generation
+- Arabic language support
+- Responsive design
+
+## Technologies Used
+
+- Python
+- Flask
+- Transformers (Hugging Face)
+- PyTorch
+- HTML/CSS/JavaScript
+
+## Setup
+
+1. Install the required dependencies:
